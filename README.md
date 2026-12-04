@@ -41,7 +41,7 @@ Cambios locales sobre upstream: `design` no trae las referencias de slides (vive
 |---|---|
 | Dirección estética de una UI nueva o rediseño | `frontend-design` |
 | Elegir estilo, paleta o tipografía por tipo de producto; reglas y auditoría UX/accesibilidad | `ui-ux-pro-max` |
-| Implementar estilos con Tailwind/shadcn (el CLI y registros de shadcn van con `vercel:shadcn`) | `ui-styling` |
+| Implementar estilos con Tailwind/shadcn, incluido el CLI de shadcn (`init`, `add`) | `ui-styling` |
 | Tokens y specs de componentes | `design-system` |
 | Presentaciones HTML | `slides` |
 | Banners, portadas, headers | `banner-design` |

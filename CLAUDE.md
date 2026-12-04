@@ -40,6 +40,8 @@ Para el detalle operativo de cada dominio, ver los skills `normativa-urb` y `gis
 
 En todo repo git, `Estado.md` en la raíz es la libreta de estado compartida entre agentes (Claude y Antigravity), entre ramas y entre equipos.
 
+Los dos agentes comitean con las mismas convenciones de mensajes y ramas, y sin línea de autoría del agente (nada de `Co-Authored-By` ni "Generated with…"). El reparto de tareas entre Claude y Antigravity cambia por proyecto: lo indica el usuario en cada caso.
+
 - **Repo propio** (el remoto `origin` pertenece a la cuenta de GitHub `DarioMofi`, o el repo no tiene remoto): `Estado.md` se versiona en git. No lo agregues a `.gitignore` (si ya está ahí, quítalo). Si no existe, créalo con el formato de abajo y agrega la línea `Estado.md merge=union` a `.gitattributes`, para que git una los bloques de distintas ramas sin marcar conflicto.
 - **Repo ajeno** (cualquier otro dueño): `Estado.md` se usa igual, pero no entra al repo. Agrégalo a `.git/info/exclude` (se ignora solo en este equipo, sin modificar archivos del repo) y no toques `.gitattributes` ni `.gitignore`. En un repo ajeno no viaja entre equipos.
 

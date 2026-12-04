@@ -1,6 +1,6 @@
 ---
 name: ui-styling
-description: "Implement styling in code with Tailwind CSS and shadcn/ui: themes, colors, dark mode, responsive utilities, and accessible component patterns (dialogs, dropdowns, forms, tables). Use when the project uses or will use Tailwind or shadcn and the look is already decided. For the shadcn CLI, adding components, or registries, use `vercel:shadcn`; for aesthetic direction, `frontend-design`."
+description: "Implement styling in code with Tailwind CSS and shadcn/ui: themes, colors, dark mode, responsive utilities, and accessible component patterns (dialogs, dropdowns, forms, tables), including setting up shadcn and adding components with its CLI. Use when the project uses or will use Tailwind or shadcn and the look is already decided. For aesthetic direction, `frontend-design`."
 argument-hint: "[component or layout]"
 license: MIT
 metadata:

@@ -11,7 +11,7 @@
 ### Rama: master
 - **Objetivo**: Mantener la configuración sin choques entre plugins y skills.
 - **Agente**: Claude
-- **Cambio**: Reparto de los 3 revisores de código (code-reviewer por defecto, mattpocock code-review para revisión formal, feature-dev:code-reviewer solo en /feature-dev) en la descripción del agente y en el README.
-- **Commit / Archivos**: agents/code-reviewer.md, README.md, Estado.md (comiteado y subido).
+- **Cambio**: Referencias a skills corregidas (`vercel:shadcn` ya no existe en vercel 0.56; `improve-codebase-architecture` solo lo invoca el usuario) y regla de commits sin autoría de agente en CLAUDE.md.
+- **Commit / Archivos**: skills/ui-styling/SKILL.md, commands/architecture-review.md, README.md, CLAUDE.md, Estado.md.
 - **Bloqueos**: Ninguno.
-- **Próximo paso**: Pegar las secciones compartidas (Estado.md y Git worktree) en la configuración de Antigravity; con la cuenta nueva de Claude, subir gis-exp y normativa-urb a claude.ai.
+- **Próximo paso**: Registrar los nombres de equipo (COMPUTERNAME) en Worktrees cuando el usuario los defina; pegar las secciones compartidas (Estado.md, Git worktree, commits) en la configuración de Antigravity.

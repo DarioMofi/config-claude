@@ -3,7 +3,7 @@ description: Auditoría de arquitectura a nivel sistema (estructura, dependencia
 argument-hint: "[eje opcional: dependencias | flujo de datos | escalabilidad | seguridad | deuda técnica]"
 ---
 
-Audita la arquitectura del proyecto actual a **nivel sistema**, no a nivel de un módulo individual — para eso existen los skills `mattpocock-skills:codebase-design` (vocabulario de módulos "deep") e `mattpocock-skills:improve-codebase-architecture` (oportunidades puntuales de refactor). Este comando no los reemplaza ni compite con ellos; opera un nivel arriba.
+Audita la arquitectura del proyecto actual a **nivel sistema**, no a nivel de un módulo individual — para eso existen los skills `mattpocock-skills:codebase-design` (vocabulario de módulos "deep") e `mattpocock-skills:improve-codebase-architecture` (oportunidades puntuales de refactor; Claude no puede invocarlo, solo el usuario con `/mattpocock-skills:improve-codebase-architecture`). Este comando no los reemplaza ni compite con ellos; opera un nivel arriba.
 
 Si el usuario pasó un foco en `$ARGUMENTS` (ej. "seguridad", "flujo de datos"), concéntrate en ese eje y trata el resto como contexto de apoyo. Si no pasó nada, cubre los 6 ejes.
 
